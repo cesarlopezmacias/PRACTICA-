@@ -8,14 +8,14 @@
     body {
       margin: 0;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background-color: #f4f8fb;
+      background: #f0f7ff;
       color: #333;
     }
 
     header {
-      background-color: #0a7cff;
+      background: linear-gradient(90deg, #0a7cff, #00c6ff);
       color: white;
-      padding: 20px;
+      padding: 25px;
       text-align: center;
     }
 
@@ -23,7 +23,7 @@
       background-color: #065ec2;
       display: flex;
       justify-content: center;
-      gap: 20px;
+      gap: 25px;
       padding: 12px;
     }
 
@@ -34,22 +34,22 @@
     }
 
     nav a:hover {
-      text-decoration: underline;
+      color: #ffd700;
     }
 
     .hero {
       background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1580281657527-47fae4f76b65') center/cover;
-      height: 300px;
+      height: 320px;
       display: flex;
       align-items: center;
       justify-content: center;
       color: white;
-      font-size: 2em;
+      font-size: 2.2em;
       text-align: center;
     }
 
     .section {
-      padding: 40px 20px;
+      padding: 50px 20px;
       text-align: center;
     }
 
@@ -57,19 +57,25 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 20px;
-      margin-top: 20px;
+      margin-top: 25px;
     }
 
     .card {
       background: white;
       padding: 20px;
-      border-radius: 12px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
       transition: transform 0.3s;
     }
 
     .card:hover {
-      transform: translateY(-5px);
+      transform: translateY(-8px);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
     }
 
     .price {
@@ -89,11 +95,17 @@
       font-weight: bold;
     }
 
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+    }
+
     iframe {
       width: 100%;
-      height: 300px;
+      height: 320px;
       border: none;
       margin-top: 20px;
+      border-radius: 12px;
     }
 
     footer {
@@ -109,34 +121,37 @@
 
 <header>
   <h1>Farmacia SaludPlus</h1>
-  <p>Tu salud es nuestra prioridad</p>
+  <p>Cuidando tu salud en Llallagua</p>
 </header>
 
 <nav>
   <a href="#inicio">Inicio</a>
   <a href="#productos">Productos</a>
-  <a href="#servicios">Servicios</a>
+  <a href="#galeria">Galería</a>
   <a href="#contacto">Contacto</a>
 </nav>
 
 <div class="hero" id="inicio">
-  Atención confiable y medicamentos de calidad
+  Atención confiable y cercana para tu bienestar
 </div>
 
 <section class="section" id="productos">
   <h2>Productos Destacados</h2>
   <div class="grid">
     <div class="card">
+      <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88">
       <h3>Paracetamol</h3>
       <p>Alivio para dolor y fiebre.</p>
       <p class="price">Bs 10</p>
     </div>
     <div class="card">
+      <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
       <h3>Ibuprofeno</h3>
       <p>Antiinflamatorio eficaz.</p>
       <p class="price">Bs 15</p>
     </div>
     <div class="card">
+      <img src="https://images.unsplash.com/photo-1603398938378-e54eab446dde">
       <h3>Vitaminas</h3>
       <p>Refuerza tu sistema inmune.</p>
       <p class="price">Bs 25</p>
@@ -144,26 +159,26 @@
   </div>
 </section>
 
-<section class="section" id="servicios">
-  <h2>Nuestros Servicios</h2>
-  <div class="grid">
-    <div class="card">Venta de medicamentos</div>
-    <div class="card">Asesoramiento farmacéutico</div>
-    <div class="card">Entrega a domicilio</div>
+<section class="section" id="galeria">
+  <h2>Nuestra Farmacia</h2>
+  <div class="grid gallery">
+    <img src="https://images.unsplash.com/photo-1588776814546-ec7e7c4dcb76">
+    <img src="https://images.unsplash.com/photo-1585435557343-3b092031a831">
+    <img src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2">
   </div>
 </section>
 
 <section class="section" id="contacto">
   <h2>Contacto</h2>
-  <p>📍 LLALLAGUA-BOLIVIA </p>
-  <p>📞 +591 63937402</p>
+  <p>📍 Llallagua, Bolivia</p>
+  <p>📞 +591 12345678</p>
   <a class="btn" href="https://wa.me/59112345678" target="_blank">Pedir por WhatsApp</a>
 
-  <iframe src="https://maps.google.com/maps?q=la%20paz%20bolivia&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+  <iframe src="https://maps.google.com/maps?q=Llallagua%20Bolivia&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
 </section>
 
 <footer>
-  <p>© 2026 Farmacia SaludPlus</p>
+  <p>© 2026 Farmacia SaludPlus - Llallagua</p>
 </footer>
 
 </body>
